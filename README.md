@@ -233,3 +233,10 @@ A daily scheduled command looks for leases that end in 30 or 7 days and notifies
 ---
 
 <sub>Built by [Nugraha Labib Mujaddid](https://github.com/nugrahalabib). This page describes a private codebase; questions about the product or a demo are welcome at [nugrahalabib@gmail.com](mailto:nugrahalabib@gmail.com).</sub>
+
+## Related
+
+- [AgentBuff](https://github.com/nugrahalabib/agentbuff-showcase)
+- [Kasir POS](https://github.com/nugrahalabib/agentbuff-pos-showcase)
+- [Absentra](https://github.com/nugrahalabib/Agentbuff-Absentra)
+- [All my work on GitHub](https://github.com/nugrahalabib)
